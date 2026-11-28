@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Pick-one row of Omarchy chip Buttons that wraps instead of overflowing.
@@ -12,8 +13,8 @@ Flow {
   id: chips
   property var options: []
   property string value: ""
-  property color foreground: Color.foreground
-  property color accent: Color.accent
+  property color foreground: Commons.Color.foreground
+  property color accent: Commons.Color.accent
   property string fontFamily: Style.font.family
   property real fontSize: Style.font.body
   // Panel-cursor highlight (-1 for none), as in ButtonGroup.

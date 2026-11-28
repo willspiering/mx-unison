@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // One setting row, terminal-style:
@@ -69,7 +70,7 @@ FocusScope {
       width: Math.min(implicitWidth, parent.width)
       text: field.label
       textFormat: Text.PlainText
-      color: Color.foreground
+      color: Commons.Color.foreground
       font.family: Style.font.family
       font.pixelSize: Style.font.body
       elide: Text.ElideRight
@@ -81,7 +82,7 @@ FocusScope {
       clip: true
       text: "·····································································································"
       textFormat: Text.PlainText
-      color: Qt.alpha(Color.foreground, 0.18)
+      color: Qt.alpha(Commons.Color.foreground, 0.18)
       font.family: Style.font.family
       font.pixelSize: Style.font.body
     }
@@ -95,7 +96,7 @@ FocusScope {
     width: field.switchable ? labelRow.width : field.innerWidth
     text: field.help
     textFormat: Text.PlainText
-    color: Qt.alpha(Color.foreground, 0.55)
+    color: Qt.alpha(Commons.Color.foreground, 0.55)
     font.family: Style.font.family
     font.pixelSize: Style.font.caption
     wrapMode: Text.WordWrap
@@ -120,7 +121,7 @@ FocusScope {
     horizontalAlignment: Text.AlignRight
     text: field.value
     textFormat: Text.PlainText
-    color: Color.foreground
+    color: Commons.Color.foreground
     font.family: Style.font.family
     font.pixelSize: Style.font.body
   }
@@ -138,8 +139,8 @@ FocusScope {
       checked: field.checked
       busy: field.busy
       interactive: false
-      foreground: Color.foreground
-      accent: Color.accent
+      foreground: Commons.Color.foreground
+      accent: Commons.Color.accent
     }
   }
 

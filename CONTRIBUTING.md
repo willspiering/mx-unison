@@ -86,4 +86,8 @@ To roll back, disable the plugin, move the current installed directory aside, co
 
 ## Source conventions
 
-Use plain-text QML sinks for device and other dynamic text. Escape dynamic text before passing it to shared tooltip components that do not expose text-format controls. Keep hardware writes on the helper’s command thread, network access explicit, and group switching opt-in. Use Omarchy theme/motion primitives and add new UI strings to `i18n/en.json`. Document behavioral limitations alongside features, and add regression tests for meaningful backend changes.
+Use plain-text QML sinks for device and other dynamic text. Escape dynamic text before passing it to shared tooltip components that do not expose text-format controls. Keep hardware writes on the helper’s command thread, network access explicit, and group switching opt-in. Use Omarchy theme/motion primitives, referring to theme colors as `Commons.Color` (with `import qs.Commons as Commons`) because a bare `Color` can resolve to Qt's own type, and add new UI strings to `i18n/en.json`. Document behavioral limitations alongside features, and add regression tests for meaningful backend changes.
+
+## Screenshots
+
+`scripts/screenshots/capture.sh` regenerates the README images in `docs/screenshots/`. It needs a running Omarchy Wayland session and briefly starts a separate Quickshell instance that loads the plugin with `stub_mxctl.py` in place of the helper and `fixture.json` as the device snapshot, so it never touches HID++, Bluetooth or real preferences. Images are grabbed from the rendered UI, not the screen, and follow the active Omarchy theme. Keep the fixture synthetic: no real serials, unit IDs, host names or paths. Pass a directory and a comma-separated list (for example `popup,settings-desk`) to render into a scratch location or only some shots.

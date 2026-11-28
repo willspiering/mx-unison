@@ -1,15 +1,16 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // Compact MX Master silhouette: body, MagSpeed wheel, thumb scoop.
 Item {
   id: root
 
   property real iconSize: Style.font.icon
-  property color color: Color.foreground
-  property color cutoutColor: Color.background
+  property color color: Commons.Color.foreground
+  property color cutoutColor: Commons.Color.background
   property bool lowBattery: false
-  property color badgeColor: Color.urgent
+  property color badgeColor: Commons.Color.urgent
 
   width: iconSize
   height: iconSize

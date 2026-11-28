@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -21,7 +22,7 @@ Column {
   Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 
   readonly property string deviceId: device ? String(device.id) : ""
-  readonly property color muted: Qt.alpha(Color.foreground, 0.55)
+  readonly property color muted: Qt.alpha(Commons.Color.foreground, 0.55)
   readonly property var assignments: (service && service.actions || []).filter(function(r) { return device && r.device === deviceId })
   readonly property bool running: !!device && ((service && service.actionRuntime || {}).activeDevices || []).indexOf(deviceId) !== -1
   // Software-capable controls first, then hardware-only ones.
@@ -180,7 +181,7 @@ Column {
     bottomPadding: Style.space(8)
     text: "! " + ((service && service.actionRuntime || {}).error || "")
     textFormat: Text.PlainText
-    color: Color.urgent
+    color: Commons.Color.urgent
     font.family: Style.font.family
     font.pixelSize: Style.font.caption
     wrapMode: Text.WordWrap
@@ -267,7 +268,7 @@ Column {
             clip: true
             text: "·····································································································"
             textFormat: Text.PlainText
-            color: Qt.alpha(Color.foreground, 0.18)
+            color: Qt.alpha(Commons.Color.foreground, 0.18)
             font.family: Style.font.family
             font.pixelSize: Style.font.body
           }
@@ -278,7 +279,7 @@ Column {
           anchors.verticalCenter: parent.verticalCenter
           text: editor.summary(entry.modelData)
           textFormat: Text.PlainText
-          color: text === strings.t("actions.default") ? editor.muted : Color.foreground
+          color: text === strings.t("actions.default") ? editor.muted : Commons.Color.foreground
           font.family: Style.font.family
           font.pixelSize: Style.font.body
           elide: Text.ElideRight
@@ -303,7 +304,7 @@ Column {
           y: Style.space(8)
           width: 1
           height: parent.height - Style.space(16)
-          color: Qt.alpha(Color.accent, 0.35)
+          color: Qt.alpha(Commons.Color.accent, 0.35)
         }
         Column {
           id: body
@@ -403,15 +404,15 @@ Column {
                 onTextChanged: if (activeFocus) editor.steps = text
                 placeholderText: strings.t("actions.stepsPlaceholder")
                 wrapMode: TextEdit.Wrap
-                color: Color.foreground
+                color: Commons.Color.foreground
                 placeholderTextColor: editor.muted
-                selectionColor: Qt.alpha(Color.accent, 0.35)
+                selectionColor: Qt.alpha(Commons.Color.accent, 0.35)
                 font.family: Style.font.family
                 font.pixelSize: Style.font.body
                 padding: Style.space(10)
                 background: Rectangle {
-                  color: Qt.alpha(Color.foreground, 0.035)
-                  border.color: stepsArea.activeFocus ? Color.accent : Qt.alpha(Color.foreground, 0.18)
+                  color: Qt.alpha(Commons.Color.foreground, 0.035)
+                  border.color: stepsArea.activeFocus ? Commons.Color.accent : Qt.alpha(Commons.Color.foreground, 0.18)
                   radius: Style.cornerRadius
                 }
                 Accessible.name: strings.t("actions.shortcut")
@@ -469,7 +470,7 @@ Column {
                     anchors.verticalCenter: parent.verticalCenter
                     text: modelData.g
                     textFormat: Text.PlainText
-                    color: Color.accent
+                    color: Commons.Color.accent
                     font.family: Style.font.family
                     font.pixelSize: Style.font.body
                   }
@@ -513,7 +514,7 @@ Column {
               anchors.verticalCenter: parent.verticalCenter
               text: editor.dirty ? strings.t("actions.unsaved") : editor.running ? "● " + strings.t("actions.running") : ""
               textFormat: Text.PlainText
-              color: editor.dirty ? Color.foreground : Color.accent
+              color: editor.dirty ? Commons.Color.foreground : Commons.Color.accent
               font.family: Style.font.family
               font.pixelSize: Style.font.caption
             }

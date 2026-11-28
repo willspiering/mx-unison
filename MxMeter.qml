@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // Block-character gauge: ▮▮▮▮▮▮▯▯▯▯ 60%. Read-only; used for battery and
 // read progress. A negative value draws nothing (unknown).
@@ -20,14 +21,14 @@ Row {
     Text {
       text: "▮".repeat(meter.filled)
       textFormat: Text.PlainText
-      color: meter.warn ? Color.urgent : Color.accent
+      color: meter.warn ? Commons.Color.urgent : Commons.Color.accent
       font.family: Style.font.family
       font.pixelSize: meter.fontSize
     }
     Text {
       text: "▯".repeat(meter.cells - meter.filled)
       textFormat: Text.PlainText
-      color: Qt.alpha(Color.foreground, 0.25)
+      color: Qt.alpha(Commons.Color.foreground, 0.25)
       font.family: Style.font.family
       font.pixelSize: meter.fontSize
     }
@@ -36,7 +37,7 @@ Row {
     visible: meter.suffix !== ""
     text: meter.suffix
     textFormat: Text.PlainText
-    color: meter.warn ? Color.urgent : Color.foreground
+    color: meter.warn ? Commons.Color.urgent : Commons.Color.foreground
     font.family: Style.font.family
     font.pixelSize: meter.fontSize
     anchors.verticalCenter: parent.verticalCenter

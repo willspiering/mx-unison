@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -32,7 +33,7 @@ Column {
     rightPadding: Style.space(10)
     text: strings.t("device.none")
     textFormat: Text.PlainText
-    color: Qt.alpha(Color.foreground, 0.55)
+    color: Qt.alpha(Commons.Color.foreground, 0.55)
     font.family: Style.font.family
     font.pixelSize: Style.font.caption
     wrapMode: Text.WordWrap
@@ -53,8 +54,8 @@ Column {
         }
       })
       value: root.setting ? Model.choiceId(root.setting) : ""
-      foreground: Color.foreground
-      accent: Color.accent
+      foreground: Commons.Color.foreground
+      accent: Commons.Color.accent
       fontFamily: Style.font.family
       onChanged: function(value) { if (root.setting) root.mx.setSetting(root.setting.name, value) }
     }
@@ -94,7 +95,7 @@ Column {
       rightPadding: Style.space(10)
       text: strings.t("device.renameHelp")
       textFormat: Text.PlainText
-      color: Qt.alpha(Color.foreground, 0.55)
+      color: Qt.alpha(Commons.Color.foreground, 0.55)
       font.family: Style.font.family
       font.pixelSize: Style.font.caption
       wrapMode: Text.WordWrap

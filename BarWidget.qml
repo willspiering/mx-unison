@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -11,10 +12,10 @@ BarWidget {
 
   readonly property bool opened: panelLoader.item ? panelLoader.item.opened === true : false
   readonly property bool popoutSwitchClosing: panelLoader.item ? panelLoader.item.popoutSwitchClosing === true : false
-  readonly property color barForeground: bar ? bar.barForeground : Color.foreground
+  readonly property color barForeground: bar ? bar.barForeground : Commons.Color.foreground
   readonly property color iconColor: {
     if (!mx.hasDevice) return Qt.darker(barForeground, 1.55)
-    if (mx.batteryLow) return bar && bar.urgent ? bar.urgent : Color.urgent
+    if (mx.batteryLow) return bar && bar.urgent ? bar.urgent : Commons.Color.urgent
     return mx.online ? barForeground : Qt.darker(barForeground, 1.55)
   }
 
@@ -147,9 +148,9 @@ BarWidget {
       MxIcon {
         iconSize: Style.bar.iconCanvas
         color: root.iconColor
-        cutoutColor: root.bar ? root.bar.background : Color.background
+        cutoutColor: root.bar ? root.bar.background : Commons.Color.background
         lowBattery: mx.batteryLow
-        badgeColor: root.bar && root.bar.urgent ? root.bar.urgent : Color.urgent
+        badgeColor: root.bar && root.bar.urgent ? root.bar.urgent : Commons.Color.urgent
       }
     }
     onPressed: function(buttonCode) {

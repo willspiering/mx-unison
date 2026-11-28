@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // A titled block of the settings window, drawn terminal-style:
 //
@@ -18,7 +19,7 @@ Column {
   property string hint: ""
   // Right-aligned text on the title rule, e.g. a live status.
   property string status: ""
-  property color statusColor: Qt.alpha(Color.foreground, 0.55)
+  property color statusColor: Qt.alpha(Commons.Color.foreground, 0.55)
   default property alias contents: body.data
 
   width: parent ? parent.width : implicitWidth
@@ -35,7 +36,7 @@ Column {
       id: heading
       text: section.title.toUpperCase()
       textFormat: Text.PlainText
-      color: Color.accent
+      color: Commons.Color.accent
       font.family: Style.font.family
       font.pixelSize: Style.font.caption
       font.bold: true
@@ -49,7 +50,7 @@ Column {
       anchors.rightMargin: statusText.visible ? Style.space(10) : 0
       anchors.verticalCenter: parent.verticalCenter
       height: 1
-      color: Qt.alpha(Color.foreground, 0.14)
+      color: Qt.alpha(Commons.Color.foreground, 0.14)
     }
     Text {
       id: statusText
@@ -70,7 +71,7 @@ Column {
     width: parent.width - section.gutter * 2
     text: section.hint
     textFormat: Text.PlainText
-    color: Qt.alpha(Color.foreground, 0.55)
+    color: Qt.alpha(Commons.Color.foreground, 0.55)
     font.family: Style.font.family
     font.pixelSize: Style.font.caption
     wrapMode: Text.WordWrap

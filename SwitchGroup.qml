@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -15,7 +16,7 @@ Column {
   spacing: Style.space(36)
   Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 
-  readonly property color dim: Qt.alpha(Color.foreground, 0.68)
+  readonly property color dim: Qt.alpha(Commons.Color.foreground, 0.68)
 
   // Every edit is saved immediately. Edits keep the configuration valid
   // (channel changes swap, removing the follow keyboard turns follow off),
@@ -132,7 +133,7 @@ Column {
     leftAlign: true
     focusable: true
     horizontalPadding: Style.space(10)
-    foreground: Color.foreground
+    foreground: Commons.Color.foreground
     fontFamily: Style.font.family
     Behavior on iconRotation { NumberAnimation { duration: Style.duration(120); easing.type: Easing.OutCubic } }
   }
@@ -156,7 +157,7 @@ Column {
           y: Style.space(4)
           text: computer.modelData.here ? "●" : "○"
           textFormat: Text.PlainText
-          color: computer.modelData.here ? Color.accent : root.dim
+          color: computer.modelData.here ? Commons.Color.accent : root.dim
           font.family: Style.font.family
           font.pixelSize: Style.font.body
         }
@@ -170,7 +171,7 @@ Column {
             width: parent.width
             text: computer.modelData.name || strings.t("group.computer").arg(I18n.formatNumber(computer.modelData.target))
             textFormat: Text.PlainText
-            color: computer.modelData.here ? Color.accent : Color.foreground
+            color: computer.modelData.here ? Commons.Color.accent : Commons.Color.foreground
             font.family: Style.font.family
             font.pixelSize: Style.font.body
             font.bold: true
@@ -192,7 +193,7 @@ Column {
             anchors.verticalCenter: parent.verticalCenter
             text: strings.t("group.here")
             textFormat: Text.PlainText
-            color: Color.accent
+            color: Commons.Color.accent
             font.family: Style.font.family
             font.pixelSize: Style.font.caption
           }
@@ -250,7 +251,7 @@ Column {
             y: Style.space(6)
             text: "└"
             textFormat: Text.PlainText
-            color: Qt.alpha(Color.foreground, 0.3)
+            color: Qt.alpha(Commons.Color.foreground, 0.3)
             font.family: Style.font.family
             font.pixelSize: Style.font.body
           }
@@ -288,7 +289,7 @@ Column {
       spacing: Style.space(6)
       Caption {
         text: "! " + strings.t("group.mismatch").arg(root.mismatched.map(root.deviceName).join(", "))
-        color: Color.foreground
+        color: Commons.Color.foreground
       }
       Button {
         x: Style.space(10)
@@ -342,7 +343,7 @@ Column {
                   function saved() { return String((root.draft.members[mapping.modelData] || [0, 1, 2])[cell.index]) }
                   value: saved()
                   options: mapping.options
-                  foreground: Color.foreground
+                  foreground: Commons.Color.foreground
                   fontFamily: Style.font.family
                   onChanged: function(next) {
                     root.updateMember(mapping.modelData, cell.index, Number(next))

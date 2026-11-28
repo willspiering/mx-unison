@@ -1,0 +1,1976 @@
+{
+ "ok": true,
+ "installed": true,
+ "accessible": true,
+ "message": "",
+ "permissionError": "",
+ "lastError": "",
+ "serving": true,
+ "ts": 0,
+ "connecting": false,
+ "progress": {
+  "done": 2,
+  "total": 2,
+  "percent": 100,
+  "label": "",
+  "phase": "idle"
+ },
+ "adapters": [
+  {
+   "id": "C548",
+   "name": "USB Receiver",
+   "kind": "bolt",
+   "productId": "C548",
+   "path": "",
+   "connection": "bolt",
+   "accessible": true
+  }
+ ],
+ "scroll": {
+  "5EED0001": 1.4
+ },
+ "scrollError": "",
+ "switchConfig": {
+  "version": 1,
+  "keyboard": "5EED0002",
+  "follow": true,
+  "members": {
+   "5EED0001": [
+    0,
+    1,
+    2
+   ],
+   "5EED0002": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "switchRuntime": {
+  "listening": true,
+  "mode": "key-report",
+  "error": "",
+  "lastKey": null,
+  "away": false,
+  "rearmPending": false
+ },
+ "profiles": [
+  {
+   "name": "Coding",
+   "deviceName": "MX Master 3S",
+   "kind": "mouse",
+   "settings": []
+  },
+  {
+   "name": "Design",
+   "deviceName": "MX Master 3S",
+   "kind": "mouse",
+   "settings": []
+  }
+ ],
+ "actions": [
+  {
+   "device": "5EED0001",
+   "control": "195",
+   "app": "",
+   "mode": "gesture",
+   "shortcut": "",
+   "gestures": {
+    "up": "SUPER+UP",
+    "down": "SUPER+DOWN",
+    "left": "SUPER+CTRL+LEFT",
+    "right": "SUPER+CTRL+RIGHT"
+   }
+  },
+  {
+   "device": "5EED0001",
+   "control": "83",
+   "app": "firefox",
+   "mode": "shortcut",
+   "shortcut": "ALT+LEFT",
+   "gestures": {}
+  }
+ ],
+ "actionRuntime": {
+  "activeDevices": [
+   "5EED0001"
+  ],
+  "error": "",
+  "available": true
+ },
+ "pointer": {
+  "5EED0001": {
+   "acceleration": "mac"
+  }
+ },
+ "pointerRuntime": {
+  "available": true,
+  "error": "",
+  "applied": [
+   "5EED0001"
+  ],
+  "missing": []
+ },
+ "devices": [
+  {
+   "id": "5EED0001",
+   "name": "MX Master 3S",
+   "codename": "MX Master 3S",
+   "kind": "mouse",
+   "online": true,
+   "path": "",
+   "productId": "B034",
+   "serial": "",
+   "unitId": "5EED0001",
+   "protocol": "HID++ 4.5",
+   "connection": "bluetooth",
+   "accessible": true,
+   "battery": {
+    "level": 72,
+    "status": "discharging",
+    "voltage": null,
+    "text": "72%"
+   },
+   "hosts": [
+    {
+     "index": 0,
+     "name": "studio",
+     "paired": true,
+     "current": true
+    },
+    {
+     "index": 1,
+     "name": "laptop",
+     "paired": true,
+     "current": false
+    },
+    {
+     "index": 2,
+     "name": "work-pc",
+     "paired": true,
+     "current": false
+    }
+   ],
+   "settings": [
+    {
+     "name": "hires-smooth-invert",
+     "label": "Scroll Wheel Direction",
+     "description": "Invert direction for vertical scroll with wheel.",
+     "kind": "toggle",
+     "persist": true,
+     "value": false,
+     "display": "False",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "hires-smooth-resolution",
+     "label": "Scroll Wheel Resolution",
+     "description": "High-sensitivity mode for vertical scroll with the wheel.\nSet to ignore if scrolling is abnormally fast or slow",
+     "kind": "toggle",
+     "persist": true,
+     "value": true,
+     "display": "True",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "hires-scroll-mode",
+     "label": "Scroll Wheel Diversion",
+     "description": "Make scroll wheel send HIRES_WHEEL HID++ notifications (which trigger Solaar rules but are otherwise ignored).",
+     "kind": "toggle",
+     "persist": true,
+     "value": false,
+     "display": "False",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "scroll-ratchet",
+     "label": "Scroll Wheel Ratcheted",
+     "description": "Switch the mouse wheel between speed-controlled ratcheting and always freespin.",
+     "kind": "choice",
+     "persist": true,
+     "value": 2,
+     "display": "Ratcheted",
+     "min": null,
+     "max": null,
+     "choices": [
+      {
+       "id": 1,
+       "name": "Freespinning"
+      },
+      {
+       "id": 2,
+       "name": "Ratcheted"
+      }
+     ],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "smart-shift",
+     "label": "Scroll Wheel Ratchet Speed",
+     "description": "Use the mouse wheel speed to switch between ratcheted and freespinning.\nThe mouse wheel is always ratcheted at 50.",
+     "kind": "range",
+     "persist": true,
+     "value": 32,
+     "display": "32",
+     "min": 1,
+     "max": 50,
+     "choices": [],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "thumb-scroll-invert",
+     "label": "Thumb Wheel Direction",
+     "description": "Invert thumb wheel scroll direction.",
+     "kind": "toggle",
+     "persist": true,
+     "value": false,
+     "display": "False",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "thumb-scroll-mode",
+     "label": "Thumb Wheel Diversion",
+     "description": "Make thumb wheel send THUMB_WHEEL HID++ notifications (which trigger Solaar rules but are otherwise ignored).",
+     "kind": "toggle",
+     "persist": true,
+     "value": false,
+     "display": "False",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "dpi",
+     "label": "Sensitivity (DPI)",
+     "description": "Mouse movement sensitivity\nMay need Onboard Profiles set to Disable to be effective.",
+     "kind": "choice",
+     "persist": true,
+     "value": 1600,
+     "display": "1600",
+     "min": null,
+     "max": null,
+     "choices": [
+      {
+       "id": 200,
+       "name": "200"
+      },
+      {
+       "id": 250,
+       "name": "250"
+      },
+      {
+       "id": 300,
+       "name": "300"
+      },
+      {
+       "id": 350,
+       "name": "350"
+      },
+      {
+       "id": 400,
+       "name": "400"
+      },
+      {
+       "id": 450,
+       "name": "450"
+      },
+      {
+       "id": 500,
+       "name": "500"
+      },
+      {
+       "id": 550,
+       "name": "550"
+      },
+      {
+       "id": 600,
+       "name": "600"
+      },
+      {
+       "id": 650,
+       "name": "650"
+      },
+      {
+       "id": 700,
+       "name": "700"
+      },
+      {
+       "id": 750,
+       "name": "750"
+      },
+      {
+       "id": 800,
+       "name": "800"
+      },
+      {
+       "id": 850,
+       "name": "850"
+      },
+      {
+       "id": 900,
+       "name": "900"
+      },
+      {
+       "id": 950,
+       "name": "950"
+      },
+      {
+       "id": 1000,
+       "name": "1000"
+      },
+      {
+       "id": 1050,
+       "name": "1050"
+      },
+      {
+       "id": 1100,
+       "name": "1100"
+      },
+      {
+       "id": 1150,
+       "name": "1150"
+      },
+      {
+       "id": 1200,
+       "name": "1200"
+      },
+      {
+       "id": 1250,
+       "name": "1250"
+      },
+      {
+       "id": 1300,
+       "name": "1300"
+      },
+      {
+       "id": 1350,
+       "name": "1350"
+      },
+      {
+       "id": 1400,
+       "name": "1400"
+      },
+      {
+       "id": 1450,
+       "name": "1450"
+      },
+      {
+       "id": 1500,
+       "name": "1500"
+      },
+      {
+       "id": 1550,
+       "name": "1550"
+      },
+      {
+       "id": 1600,
+       "name": "1600"
+      },
+      {
+       "id": 1650,
+       "name": "1650"
+      },
+      {
+       "id": 1700,
+       "name": "1700"
+      },
+      {
+       "id": 1750,
+       "name": "1750"
+      },
+      {
+       "id": 1800,
+       "name": "1800"
+      },
+      {
+       "id": 1850,
+       "name": "1850"
+      },
+      {
+       "id": 1900,
+       "name": "1900"
+      },
+      {
+       "id": 1950,
+       "name": "1950"
+      },
+      {
+       "id": 2000,
+       "name": "2000"
+      },
+      {
+       "id": 2050,
+       "name": "2050"
+      },
+      {
+       "id": 2100,
+       "name": "2100"
+      },
+      {
+       "id": 2150,
+       "name": "2150"
+      },
+      {
+       "id": 2200,
+       "name": "2200"
+      },
+      {
+       "id": 2250,
+       "name": "2250"
+      },
+      {
+       "id": 2300,
+       "name": "2300"
+      },
+      {
+       "id": 2350,
+       "name": "2350"
+      },
+      {
+       "id": 2400,
+       "name": "2400"
+      },
+      {
+       "id": 2450,
+       "name": "2450"
+      },
+      {
+       "id": 2500,
+       "name": "2500"
+      },
+      {
+       "id": 2550,
+       "name": "2550"
+      },
+      {
+       "id": 2600,
+       "name": "2600"
+      },
+      {
+       "id": 2650,
+       "name": "2650"
+      },
+      {
+       "id": 2700,
+       "name": "2700"
+      },
+      {
+       "id": 2750,
+       "name": "2750"
+      },
+      {
+       "id": 2800,
+       "name": "2800"
+      },
+      {
+       "id": 2850,
+       "name": "2850"
+      },
+      {
+       "id": 2900,
+       "name": "2900"
+      },
+      {
+       "id": 2950,
+       "name": "2950"
+      },
+      {
+       "id": 3000,
+       "name": "3000"
+      },
+      {
+       "id": 3050,
+       "name": "3050"
+      },
+      {
+       "id": 3100,
+       "name": "3100"
+      },
+      {
+       "id": 3150,
+       "name": "3150"
+      },
+      {
+       "id": 3200,
+       "name": "3200"
+      },
+      {
+       "id": 3250,
+       "name": "3250"
+      },
+      {
+       "id": 3300,
+       "name": "3300"
+      },
+      {
+       "id": 3350,
+       "name": "3350"
+      },
+      {
+       "id": 3400,
+       "name": "3400"
+      },
+      {
+       "id": 3450,
+       "name": "3450"
+      },
+      {
+       "id": 3500,
+       "name": "3500"
+      },
+      {
+       "id": 3550,
+       "name": "3550"
+      },
+      {
+       "id": 3600,
+       "name": "3600"
+      },
+      {
+       "id": 3650,
+       "name": "3650"
+      },
+      {
+       "id": 3700,
+       "name": "3700"
+      },
+      {
+       "id": 3750,
+       "name": "3750"
+      },
+      {
+       "id": 3800,
+       "name": "3800"
+      },
+      {
+       "id": 3850,
+       "name": "3850"
+      },
+      {
+       "id": 3900,
+       "name": "3900"
+      },
+      {
+       "id": 3950,
+       "name": "3950"
+      },
+      {
+       "id": 4000,
+       "name": "4000"
+      },
+      {
+       "id": 4050,
+       "name": "4050"
+      },
+      {
+       "id": 4100,
+       "name": "4100"
+      },
+      {
+       "id": 4150,
+       "name": "4150"
+      },
+      {
+       "id": 4200,
+       "name": "4200"
+      },
+      {
+       "id": 4250,
+       "name": "4250"
+      },
+      {
+       "id": 4300,
+       "name": "4300"
+      },
+      {
+       "id": 4350,
+       "name": "4350"
+      },
+      {
+       "id": 4400,
+       "name": "4400"
+      },
+      {
+       "id": 4450,
+       "name": "4450"
+      },
+      {
+       "id": 4500,
+       "name": "4500"
+      },
+      {
+       "id": 4550,
+       "name": "4550"
+      },
+      {
+       "id": 4600,
+       "name": "4600"
+      },
+      {
+       "id": 4650,
+       "name": "4650"
+      },
+      {
+       "id": 4700,
+       "name": "4700"
+      },
+      {
+       "id": 4750,
+       "name": "4750"
+      },
+      {
+       "id": 4800,
+       "name": "4800"
+      },
+      {
+       "id": 4850,
+       "name": "4850"
+      },
+      {
+       "id": 4900,
+       "name": "4900"
+      },
+      {
+       "id": 4950,
+       "name": "4950"
+      },
+      {
+       "id": 5000,
+       "name": "5000"
+      },
+      {
+       "id": 5050,
+       "name": "5050"
+      },
+      {
+       "id": 5100,
+       "name": "5100"
+      },
+      {
+       "id": 5150,
+       "name": "5150"
+      },
+      {
+       "id": 5200,
+       "name": "5200"
+      },
+      {
+       "id": 5250,
+       "name": "5250"
+      },
+      {
+       "id": 5300,
+       "name": "5300"
+      },
+      {
+       "id": 5350,
+       "name": "5350"
+      },
+      {
+       "id": 5400,
+       "name": "5400"
+      },
+      {
+       "id": 5450,
+       "name": "5450"
+      },
+      {
+       "id": 5500,
+       "name": "5500"
+      },
+      {
+       "id": 5550,
+       "name": "5550"
+      },
+      {
+       "id": 5600,
+       "name": "5600"
+      },
+      {
+       "id": 5650,
+       "name": "5650"
+      },
+      {
+       "id": 5700,
+       "name": "5700"
+      },
+      {
+       "id": 5750,
+       "name": "5750"
+      },
+      {
+       "id": 5800,
+       "name": "5800"
+      },
+      {
+       "id": 5850,
+       "name": "5850"
+      },
+      {
+       "id": 5900,
+       "name": "5900"
+      },
+      {
+       "id": 5950,
+       "name": "5950"
+      },
+      {
+       "id": 6000,
+       "name": "6000"
+      },
+      {
+       "id": 6050,
+       "name": "6050"
+      },
+      {
+       "id": 6100,
+       "name": "6100"
+      },
+      {
+       "id": 6150,
+       "name": "6150"
+      },
+      {
+       "id": 6200,
+       "name": "6200"
+      },
+      {
+       "id": 6250,
+       "name": "6250"
+      },
+      {
+       "id": 6300,
+       "name": "6300"
+      },
+      {
+       "id": 6350,
+       "name": "6350"
+      },
+      {
+       "id": 6400,
+       "name": "6400"
+      },
+      {
+       "id": 6450,
+       "name": "6450"
+      },
+      {
+       "id": 6500,
+       "name": "6500"
+      },
+      {
+       "id": 6550,
+       "name": "6550"
+      },
+      {
+       "id": 6600,
+       "name": "6600"
+      },
+      {
+       "id": 6650,
+       "name": "6650"
+      },
+      {
+       "id": 6700,
+       "name": "6700"
+      },
+      {
+       "id": 6750,
+       "name": "6750"
+      },
+      {
+       "id": 6800,
+       "name": "6800"
+      },
+      {
+       "id": 6850,
+       "name": "6850"
+      },
+      {
+       "id": 6900,
+       "name": "6900"
+      },
+      {
+       "id": 6950,
+       "name": "6950"
+      },
+      {
+       "id": 7000,
+       "name": "7000"
+      },
+      {
+       "id": 7050,
+       "name": "7050"
+      },
+      {
+       "id": 7100,
+       "name": "7100"
+      },
+      {
+       "id": 7150,
+       "name": "7150"
+      },
+      {
+       "id": 7200,
+       "name": "7200"
+      },
+      {
+       "id": 7250,
+       "name": "7250"
+      },
+      {
+       "id": 7300,
+       "name": "7300"
+      },
+      {
+       "id": 7350,
+       "name": "7350"
+      },
+      {
+       "id": 7400,
+       "name": "7400"
+      },
+      {
+       "id": 7450,
+       "name": "7450"
+      },
+      {
+       "id": 7500,
+       "name": "7500"
+      },
+      {
+       "id": 7550,
+       "name": "7550"
+      },
+      {
+       "id": 7600,
+       "name": "7600"
+      },
+      {
+       "id": 7650,
+       "name": "7650"
+      },
+      {
+       "id": 7700,
+       "name": "7700"
+      },
+      {
+       "id": 7750,
+       "name": "7750"
+      },
+      {
+       "id": 7800,
+       "name": "7800"
+      },
+      {
+       "id": 7850,
+       "name": "7850"
+      },
+      {
+       "id": 7900,
+       "name": "7900"
+      },
+      {
+       "id": 7950,
+       "name": "7950"
+      },
+      {
+       "id": 8000,
+       "name": "8000"
+      }
+     ],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "reprogrammable-keys",
+     "label": "Key/Button Actions",
+     "description": "Change the action for the key or button.  Overridden by diversion.\nChanging important actions (such as for the left mouse button) can result in an unusable system.",
+     "kind": "map_choice",
+     "persist": true,
+     "value": {
+      "80": 80,
+      "81": 81,
+      "82": 82,
+      "83": 83,
+      "86": 86,
+      "195": 195,
+      "196": 196
+     },
+     "display": "{Left Button:Left Click, Right Button:Right Click, Middle Button:Mouse Middle Button, Back Button:Mouse Back Button, Forward Button:Mouse Forward Button, Mouse Gesture Button:Gesture Button Navigation, Smart Shift:Smart Shift}",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [
+      {
+       "key": "80",
+       "label": "Left Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 80,
+         "name": "Left Click"
+        },
+        {
+         "id": 81,
+         "name": "Right Click"
+        }
+       ],
+       "value": 80
+      },
+      {
+       "key": "81",
+       "label": "Right Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 81,
+         "name": "Right Click"
+        },
+        {
+         "id": 80,
+         "name": "Left Click"
+        }
+       ],
+       "value": 81
+      },
+      {
+       "key": "82",
+       "label": "Middle Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 82,
+         "name": "Mouse Middle Button"
+        },
+        {
+         "id": 80,
+         "name": "Left Click"
+        },
+        {
+         "id": 81,
+         "name": "Right Click"
+        },
+        {
+         "id": 83,
+         "name": "Mouse Back Button"
+        },
+        {
+         "id": 86,
+         "name": "Mouse Forward Button"
+        },
+        {
+         "id": 195,
+         "name": "Gesture Button Navigation"
+        },
+        {
+         "id": 196,
+         "name": "Smart Shift"
+        }
+       ],
+       "value": 82
+      },
+      {
+       "key": "83",
+       "label": "Back Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 83,
+         "name": "Mouse Back Button"
+        },
+        {
+         "id": 80,
+         "name": "Left Click"
+        },
+        {
+         "id": 81,
+         "name": "Right Click"
+        },
+        {
+         "id": 82,
+         "name": "Mouse Middle Button"
+        },
+        {
+         "id": 86,
+         "name": "Mouse Forward Button"
+        },
+        {
+         "id": 195,
+         "name": "Gesture Button Navigation"
+        },
+        {
+         "id": 196,
+         "name": "Smart Shift"
+        }
+       ],
+       "value": 83
+      },
+      {
+       "key": "86",
+       "label": "Forward Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 86,
+         "name": "Mouse Forward Button"
+        },
+        {
+         "id": 80,
+         "name": "Left Click"
+        },
+        {
+         "id": 81,
+         "name": "Right Click"
+        },
+        {
+         "id": 82,
+         "name": "Mouse Middle Button"
+        },
+        {
+         "id": 83,
+         "name": "Mouse Back Button"
+        },
+        {
+         "id": 195,
+         "name": "Gesture Button Navigation"
+        },
+        {
+         "id": 196,
+         "name": "Smart Shift"
+        }
+       ],
+       "value": 86
+      },
+      {
+       "key": "195",
+       "label": "Mouse Gesture Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 195,
+         "name": "Gesture Button Navigation"
+        },
+        {
+         "id": 80,
+         "name": "Left Click"
+        },
+        {
+         "id": 81,
+         "name": "Right Click"
+        },
+        {
+         "id": 82,
+         "name": "Mouse Middle Button"
+        },
+        {
+         "id": 83,
+         "name": "Mouse Back Button"
+        },
+        {
+         "id": 86,
+         "name": "Mouse Forward Button"
+        },
+        {
+         "id": 196,
+         "name": "Smart Shift"
+        }
+       ],
+       "value": 195
+      },
+      {
+       "key": "196",
+       "label": "Smart Shift",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 196,
+         "name": "Smart Shift"
+        },
+        {
+         "id": 80,
+         "name": "Left Click"
+        },
+        {
+         "id": 81,
+         "name": "Right Click"
+        },
+        {
+         "id": 82,
+         "name": "Mouse Middle Button"
+        },
+        {
+         "id": 83,
+         "name": "Mouse Back Button"
+        },
+        {
+         "id": 86,
+         "name": "Mouse Forward Button"
+        },
+        {
+         "id": 195,
+         "name": "Gesture Button Navigation"
+        }
+       ],
+       "value": 196
+      }
+     ],
+     "readError": ""
+    },
+    {
+     "name": "divert-keys",
+     "label": "Key/Button Diversion",
+     "description": "Make the key or button send HID++ notifications (Diverted) or initiate Mouse Gestures or Sliding DPI",
+     "kind": "map_choice",
+     "persist": true,
+     "value": {
+      "82": 0,
+      "83": 0,
+      "86": 0,
+      "195": 0,
+      "196": 0
+     },
+     "display": "{Middle Button:Regular, Back Button:Regular, Forward Button:Regular, Mouse Gesture Button:Regular, Smart Shift:Regular}",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [
+      {
+       "key": "82",
+       "label": "Middle Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        },
+        {
+         "id": 2,
+         "name": "Mouse Gestures"
+        },
+        {
+         "id": 3,
+         "name": "Sliding DPI"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "83",
+       "label": "Back Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        },
+        {
+         "id": 2,
+         "name": "Mouse Gestures"
+        },
+        {
+         "id": 3,
+         "name": "Sliding DPI"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "86",
+       "label": "Forward Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        },
+        {
+         "id": 2,
+         "name": "Mouse Gestures"
+        },
+        {
+         "id": 3,
+         "name": "Sliding DPI"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "195",
+       "label": "Mouse Gesture Button",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        },
+        {
+         "id": 2,
+         "name": "Mouse Gestures"
+        },
+        {
+         "id": 3,
+         "name": "Sliding DPI"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "196",
+       "label": "Smart Shift",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        },
+        {
+         "id": 2,
+         "name": "Mouse Gestures"
+        },
+        {
+         "id": 3,
+         "name": "Sliding DPI"
+        }
+       ],
+       "value": 0
+      }
+     ],
+     "readError": ""
+    },
+    {
+     "name": "change-host",
+     "label": "Change Host",
+     "description": "Switch connection to a different host",
+     "kind": "choice",
+     "persist": false,
+     "value": 0,
+     "display": "1:studio",
+     "min": null,
+     "max": null,
+     "choices": [
+      {
+       "id": 0,
+       "name": "1:studio"
+      },
+      {
+       "id": 1,
+       "name": "2:laptop"
+      },
+      {
+       "id": 2,
+       "name": "3:work-pc"
+      }
+     ],
+     "keys": [],
+     "readError": ""
+    }
+   ],
+   "readonly": false,
+   "adapter": "",
+   "changeHostVersion": 1
+  },
+  {
+   "id": "5EED0002",
+   "name": "MX Mechanical Mini",
+   "codename": "MX MCHNCL M",
+   "kind": "keyboard",
+   "online": true,
+   "path": "",
+   "productId": "B367",
+   "serial": "5EED0002",
+   "unitId": "5EED0002",
+   "protocol": "HID++ 4.5",
+   "connection": "bolt",
+   "accessible": true,
+   "battery": {
+    "level": 90,
+    "status": "discharging",
+    "voltage": null,
+    "text": "90%"
+   },
+   "hosts": [
+    {
+     "index": 0,
+     "name": "studio",
+     "paired": true,
+     "current": true
+    },
+    {
+     "index": 1,
+     "name": "laptop",
+     "paired": true,
+     "current": false
+    },
+    {
+     "index": 2,
+     "name": "work-pc",
+     "paired": true,
+     "current": false
+    }
+   ],
+   "settings": [
+    {
+     "name": "backlight",
+     "label": "Backlight",
+     "description": "Illumination level on keyboard.  Changes made are only applied in Manual mode.",
+     "kind": "choice",
+     "persist": true,
+     "value": 0,
+     "display": "Enabled",
+     "min": null,
+     "max": null,
+     "choices": [
+      {
+       "id": 0,
+       "name": "Enabled"
+      },
+      {
+       "id": 255,
+       "name": "Disabled"
+      }
+     ],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "fn-swap",
+     "label": "Swap Fx function",
+     "description": "When set, the F1..F12 keys will activate their special function,\nand you must hold the FN key to activate their standard function.\n\nWhen unset, the F1..F12 keys will activate their standard function,\nand you must hold the FN key to activate their special function.",
+     "kind": "toggle",
+     "persist": true,
+     "value": true,
+     "display": "True",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "divert-keys",
+     "label": "Key/Button Diversion",
+     "description": "Make the key or button send HID++ notifications (Diverted) or initiate Mouse Gestures or Sliding DPI",
+     "kind": "map_choice",
+     "persist": true,
+     "value": {
+      "212": 0,
+      "226": 0,
+      "227": 0,
+      "231": 0,
+      "232": 0,
+      "233": 0,
+      "259": 0,
+      "264": 0,
+      "266": 0,
+      "267": 0,
+      "268": 0,
+      "269": 0,
+      "270": 0,
+      "271": 0,
+      "272": 0,
+      "273": 0,
+      "274": 0,
+      "277": 0,
+      "279": 0,
+      "280": 0,
+      "281": 0,
+      "282": 0,
+      "283": 0,
+      "284": 0,
+      "286": 0,
+      "316": 0,
+      "321": 0
+     },
+     "display": "{MultiPlatform Search:Regular, Backlight Down:Regular, Backlight Up:Regular, Mute Sound:Regular, Volume Down:Regular, Volume Up:Regular, Dictation:Regular, Emoji:Regular, Screen Capture:Regular, Grave Accent:Regular, Tab Key:Regular, Caps Lock:Regular, Left Shift:Regular, Left Control:Regular, Left Option/Start:Regular, Left Command/Alt:Regular, Right Command/Alt:Regular, Right Shift:Regular, Delete:Regular, Home:Regular, End:Regular, Page Up:Regular, Page Down:Regular, Mute Microphone:Regular, Backslash:Regular, Right Option/Start/2:Regular, Play/Pause mini:Regular}",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [
+      {
+       "key": "226",
+       "label": "Backlight Down",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "227",
+       "label": "Backlight Up",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "259",
+       "label": "Dictation",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "264",
+       "label": "Emoji",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "266",
+       "label": "Screen Capture",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "284",
+       "label": "Mute Microphone",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "212",
+       "label": "MultiPlatform Search",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "321",
+       "label": "Play/Pause mini",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "231",
+       "label": "Mute Sound",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "232",
+       "label": "Volume Down",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "233",
+       "label": "Volume Up",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "267",
+       "label": "Grave Accent",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "268",
+       "label": "Tab Key",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "269",
+       "label": "Caps Lock",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "270",
+       "label": "Left Shift",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "271",
+       "label": "Left Control",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "272",
+       "label": "Left Option/Start",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "273",
+       "label": "Left Command/Alt",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "274",
+       "label": "Right Command/Alt",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "316",
+       "label": "Right Option/Start/2",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "277",
+       "label": "Right Shift",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "286",
+       "label": "Backslash",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "279",
+       "label": "Delete",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "280",
+       "label": "Home",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "281",
+       "label": "End",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "282",
+       "label": "Page Up",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      },
+      {
+       "key": "283",
+       "label": "Page Down",
+       "kind": "choice",
+       "choices": [
+        {
+         "id": 0,
+         "name": "Regular"
+        },
+        {
+         "id": 1,
+         "name": "Diverted"
+        }
+       ],
+       "value": 0
+      }
+     ],
+     "readError": ""
+    },
+    {
+     "name": "disable-keyboard-keys",
+     "label": "Disable keys",
+     "description": "Disable specific keyboard keys.",
+     "kind": "multiple_toggle",
+     "persist": true,
+     "value": {
+      "1": false,
+      "4": false,
+      "8": false,
+      "16": false
+     },
+     "display": "{Caps Lock:False, Scroll Lock:False, Insert:False, Win:False}",
+     "min": null,
+     "max": null,
+     "choices": [],
+     "keys": [
+      {
+       "key": "1",
+       "label": "Caps Lock",
+       "kind": "toggle",
+       "value": false
+      },
+      {
+       "key": "2",
+       "label": "Num Lock",
+       "kind": "toggle",
+       "value": false
+      },
+      {
+       "key": "4",
+       "label": "Scroll Lock",
+       "kind": "toggle",
+       "value": false
+      },
+      {
+       "key": "8",
+       "label": "Insert",
+       "kind": "toggle",
+       "value": false
+      },
+      {
+       "key": "16",
+       "label": "Win",
+       "kind": "toggle",
+       "value": false
+      }
+     ],
+     "readError": ""
+    },
+    {
+     "name": "multiplatform",
+     "label": "Set OS",
+     "description": "Change keys to match OS.",
+     "kind": "choice",
+     "persist": true,
+     "value": 0,
+     "display": "Windows",
+     "min": null,
+     "max": null,
+     "choices": [
+      {
+       "id": 0,
+       "name": "Windows"
+      },
+      {
+       "id": 1,
+       "name": "MacOS"
+      },
+      {
+       "id": 2,
+       "name": "iOS"
+      }
+     ],
+     "keys": [],
+     "readError": ""
+    },
+    {
+     "name": "change-host",
+     "label": "Change Host",
+     "description": "Switch connection to a different host",
+     "kind": "choice",
+     "persist": false,
+     "value": 0,
+     "display": "1:studio",
+     "min": null,
+     "max": null,
+     "choices": [
+      {
+       "id": 0,
+       "name": "1:studio"
+      },
+      {
+       "id": 1,
+       "name": "2:laptop"
+      },
+      {
+       "id": 2,
+       "name": "3:work-pc"
+      }
+     ],
+     "keys": [],
+     "readError": ""
+    }
+   ],
+   "readonly": false,
+   "adapter": "Bolt Receiver",
+   "changeHostVersion": 1
+  }
+ ]
+}

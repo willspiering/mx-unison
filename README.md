@@ -11,6 +11,27 @@ It runs inside Omarchy's existing Quickshell bar, talks to devices locally over 
 
 > **Status: early development (0.1.0).** Device settings work on the hardware they have been tried on. In one real setup (MX Master 3S over Bluetooth plus MX Mechanical Mini over Bolt), switching the group with the shortcut and with the keyboard's own Easy-Switch key both worked, outbound. Neither has been tested widely, and physical following is still experimental. This is not full Logi Options+ parity. See [Limitations](#limitations).
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/popup.png" alt="The MX Unison bar popup: device list with battery meters, buttons to switch the desk to another computer, and quick DPI and SmartShift controls" width="320">
+</p>
+
+![The Desk page of the settings window: both devices, one-press switching between three computers, and which devices move with the group](docs/screenshots/settings-desk.png)
+
+<details>
+<summary>More screenshots</summary>
+
+![Mouse settings: DPI, macOS-style acceleration, SmartShift, scroll direction and per-mouse scroll speed](docs/screenshots/settings-mouse.png)
+
+![Mouse buttons and gestures, the Easy-Switch channel and profiles](docs/screenshots/settings-mouse-buttons.png)
+
+![Keyboard settings: function-key mode, backlight, OS layout and disabled keys](docs/screenshots/settings-keyboard.png)
+
+</details>
+
+The screenshots use synthetic devices and host names and the active Omarchy theme. Regenerate them with `scripts/screenshots/capture.sh`.
+
 ## Contents
 
 - [What sets it apart](#what-sets-it-apart)
